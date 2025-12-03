@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     .traffic{
+        border: 2px solid black;
+        border-radius: 50px;
+        width:100px;
+        height: 300px;
+        background: black;
+        margin: 300px;
+        margin-left: 900px;
+
+     
+      }
+        .l{/*one L manmy funvction*/
+            width: 100px;/*s1*/
+            height :100px;/*s1*/
+            border-radius: 50px;
+            
+          
+        }
+        .green{/*s1*/
+             background-color: green;
+        }
+        .yellow{/*s1*/
+             background-color: yellow;
+        }/*s1*/
+        .red{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="traffic">
+        <div class="l red"></div>  <!-- imp -->
+        <div class="l yellow"></div><!-- imp -->
+        <div class="l green"></div><!-- imp -->
+    </div>
+    <script>
+        let r = document.querySelector('.red');//imp
+        let y = document.querySelector('.yellow');//imp
+        let g = document.querySelector('.green');//imp
+        
+        function cc(){//i forgot fumction omce
+            // setTimeout(()=>{},1009)
+            setTimeout(()=>{
+                r.style.backgroundColor='red';//c capital in backgrounf and '' used
+                y.style.backgroundColor='transparent';
+                g.style.backgroundColor="transparent";//errro by me
+                    setTimeout(()=>{
+                    r.style.backgroundColor='transparent';//c capital in backgrounf and '' used
+                    y.style.backgroundColor='yellow';
+                    g.style.backgroundColor='transparent';
+                        setTimeout(()=>{
+                        r.style.backgroundColor='transparent';//c capital in backgrounf and '' used
+                        y.style.backgroundColor='transparent';
+                        g.style.backgroundColor='green'; 
+                        cc();
+                      },1000);
+                },1000);
+            },1000);
+        }
+        cc();
+    </script>
+</body>
+</html>
